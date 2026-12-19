@@ -1,0 +1,519 @@
+2026-12-06 17:49:08,384 | TestAgent | INFO | ScoutMind Test Agent is processing a task.
+2026-12-06 17:49:08,384 | TestAgent | INFO | ScoutMind Test Agent completed the task.
+2026-12-06 18:21:37,941 | httpx2 | INFO | HTTP Request: GET https://generativelanguage.googleapis.com/v1/models "HTTP/1.1 200 OK"
+2026-12-06 18:21:51,889 | httpx | INFO | HTTP Request: GET https://api.groq.com/openai/v1/models "HTTP/1.1 200 OK"
+2026-12-06 18:23:31,371 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 18:23:31,569 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-12-06 18:24:28,655 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 18:24:29,520 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 18:24:46,020 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 18:26:26,499 | B2BSalesAgent | INFO | B2B Sales Agent is processing a task.
+2026-12-06 18:26:26,500 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 18:26:28,776 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 18:26:28,776 | B2BSalesAgent | INFO | B2B Sales Agent completed the task.
+2026-12-06 18:28:22,292 | BusinessAnalystAgent | INFO | Business Analyst Agent is processing a task.
+2026-12-06 18:28:22,293 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 18:28:22,929 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 18:28:22,929 | BusinessAnalystAgent | INFO | Business Analyst Agent completed the task.
+2026-12-06 18:31:30,027 | DataAnalystAgent | INFO | Searching the ScoutMind database.
+2026-12-06 18:31:30,200 | DataAnalystAgent | INFO | 15 candidates found.
+2026-12-06 18:31:30,205 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-06 18:31:32,571 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 18:31:32,571 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-06 18:33:06,106 | DataScientistAgent | INFO | Development data available for 2 of 15 candidates.
+2026-12-06 18:33:06,108 | DataScientistAgent | INFO | Data Scientist Agent is processing a task.
+2026-12-06 18:33:08,519 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 18:33:08,525 | DataScientistAgent | INFO | Data Scientist Agent completed the task.
+2026-12-06 18:34:52,582 | CFOAgent | INFO | Financial assessment completed. Client budget: 10000000 EUR.
+2026-12-06 18:34:52,584 | CFOAgent | INFO | CFO Agent is processing a task.
+2026-12-06 18:34:54,619 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 18:34:54,625 | CFOAgent | INFO | CFO Agent completed the task.
+2026-12-06 18:36:26,985 | RiskManagerAgent | INFO | Risk assessment completed for 15 candidates.
+2026-12-06 18:36:26,987 | RiskManagerAgent | INFO | Risk Manager Agent is processing a task.
+2026-12-06 18:36:29,229 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 18:36:29,235 | RiskManagerAgent | INFO | Risk Manager Agent completed the task.
+2026-12-06 18:37:57,765 | CEOAgent | INFO | Final ranking completed for 15 candidates.
+2026-12-06 18:37:57,766 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-06 18:37:57,767 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 18:38:01,646 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 18:38:01,651 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-06 18:40:27,366 | ScoutMindCompany | INFO | [20261206_184027_9bab7ee1] ScoutMind operation started.
+2026-12-06 18:40:27,367 | ScoutMindCompany | INFO | [20261206_184027_9bab7ee1] B2B Sales is processing the request.
+2026-12-06 18:40:27,368 | B2BSalesAgent | INFO | B2B Sales Agent is processing a task.
+2026-12-06 18:40:27,369 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 18:40:31,113 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 18:40:31,113 | B2BSalesAgent | INFO | B2B Sales Agent completed the task.
+2026-12-06 18:40:31,113 | ScoutMindCompany | INFO | [20261206_184027_9bab7ee1] Business Analyst is extracting criteria.
+2026-12-06 18:40:31,113 | BusinessAnalystAgent | INFO | Business Analyst Agent is processing a task.
+2026-12-06 18:40:31,113 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 18:40:32,354 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 18:40:32,354 | BusinessAnalystAgent | INFO | Business Analyst Agent completed the task.
+2026-12-06 18:40:32,354 | ScoutMindCompany | INFO | [20261206_184027_9bab7ee1] Data Analyst is searching players.
+2026-12-06 18:40:32,354 | DataAnalystAgent | INFO | Searching the ScoutMind database.
+2026-12-06 18:40:32,527 | DataAnalystAgent | INFO | 15 candidates found.
+2026-12-06 18:40:32,543 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-06 18:40:34,802 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 18:40:34,802 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-06 18:40:34,802 | ScoutMindCompany | INFO | [20261206_184027_9bab7ee1] data_scientist is evaluating candidates.
+2026-12-06 18:40:34,850 | DataScientistAgent | INFO | Development data available for 2 of 15 candidates.
+2026-12-06 18:40:34,850 | DataScientistAgent | INFO | Data Scientist Agent is processing a task.
+2026-12-06 18:40:36,611 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 18:40:36,611 | DataScientistAgent | INFO | Data Scientist Agent completed the task.
+2026-12-06 18:40:36,611 | ScoutMindCompany | INFO | [20261206_184027_9bab7ee1] cfo is evaluating candidates.
+2026-12-06 18:40:36,628 | CFOAgent | INFO | Financial assessment completed. Client budget: 10000000 EUR.
+2026-12-06 18:40:36,630 | CFOAgent | INFO | CFO Agent is processing a task.
+2026-12-06 18:40:38,304 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 18:40:38,304 | CFOAgent | INFO | CFO Agent completed the task.
+2026-12-06 18:40:38,304 | ScoutMindCompany | INFO | [20261206_184027_9bab7ee1] risk_manager is evaluating candidates.
+2026-12-06 18:40:38,316 | RiskManagerAgent | INFO | Risk assessment completed for 15 candidates.
+2026-12-06 18:40:38,318 | RiskManagerAgent | INFO | Risk Manager Agent is processing a task.
+2026-12-06 18:40:38,401 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 18:40:38,401 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 23.000000 seconds
+2026-12-06 18:41:03,774 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 18:41:03,774 | RiskManagerAgent | INFO | Risk Manager Agent completed the task.
+2026-12-06 18:41:03,774 | ScoutMindCompany | INFO | [20261206_184027_9bab7ee1] CEO is preparing the final report.
+2026-12-06 18:41:03,774 | CEOAgent | INFO | Final ranking completed for 15 candidates.
+2026-12-06 18:41:03,774 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-06 18:41:03,774 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 18:41:07,661 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 18:41:07,666 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-06 18:41:07,675 | ScoutMindCompany | INFO | Results saved to C:\Users\egeme\ScoutMind\reports\20261206_184027_9bab7ee1
+2026-12-06 18:41:07,675 | ScoutMindCompany | INFO | [20261206_184027_9bab7ee1] ScoutMind operation completed.
+2026-12-06 19:00:04,060 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] ScoutMind operation started.
+2026-12-06 19:00:04,061 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] B2B Sales is processing the request.
+2026-12-06 19:00:04,062 | B2BSalesAgent | INFO | B2B Sales Agent is processing a task.
+2026-12-06 19:00:04,062 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 19:00:05,778 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 19:00:05,784 | B2BSalesAgent | INFO | B2B Sales Agent completed the task.
+2026-12-06 19:00:05,784 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] Business Analyst is extracting criteria.
+2026-12-06 19:00:05,784 | BusinessAnalystAgent | INFO | Business Analyst Agent is processing a task.
+2026-12-06 19:00:05,784 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 19:00:06,419 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 19:00:06,419 | BusinessAnalystAgent | INFO | Business Analyst Agent completed the task.
+2026-12-06 19:00:06,419 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] Data Analyst is searching players.
+2026-12-06 19:00:06,419 | DataAnalystAgent | INFO | Searching the ScoutMind database.
+2026-12-06 19:00:06,600 | DataAnalystAgent | INFO | 15 candidates found.
+2026-12-06 19:00:06,600 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-06 19:00:09,027 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:00:09,027 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-06 19:00:09,027 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] data_scientist is evaluating candidates.
+2026-12-06 19:00:09,066 | DataScientistAgent | INFO | Development data available for 2 of 15 candidates.
+2026-12-06 19:00:09,066 | DataScientistAgent | INFO | Data Scientist Agent is processing a task.
+2026-12-06 19:00:10,671 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:00:10,671 | DataScientistAgent | INFO | Data Scientist Agent completed the task.
+2026-12-06 19:00:10,671 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] cfo is evaluating candidates.
+2026-12-06 19:00:10,671 | CFOAgent | INFO | Financial assessment completed. Client budget: 10000000 EUR.
+2026-12-06 19:00:10,683 | CFOAgent | INFO | CFO Agent is processing a task.
+2026-12-06 19:00:12,805 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:00:12,805 | CFOAgent | INFO | CFO Agent completed the task.
+2026-12-06 19:00:12,805 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] risk_manager is evaluating candidates.
+2026-12-06 19:00:12,832 | RiskManagerAgent | INFO | Risk assessment completed for 15 candidates.
+2026-12-06 19:00:12,843 | RiskManagerAgent | INFO | Risk Manager Agent is processing a task.
+2026-12-06 19:00:15,119 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:00:15,119 | RiskManagerAgent | INFO | Risk Manager Agent completed the task.
+2026-12-06 19:00:15,119 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] CEO is preparing the final report.
+2026-12-06 19:00:15,127 | CEOAgent | INFO | Final ranking completed for 15 candidates.
+2026-12-06 19:00:15,128 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-06 19:00:15,128 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 19:00:19,795 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 19:00:19,795 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-06 19:00:19,795 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] CEO is assigning reporting tasks.
+2026-12-06 19:00:19,808 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-06 19:00:19,809 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 19:00:20,387 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 19:00:20,387 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-06 19:00:20,387 | CEOAgent | INFO | CEO assigned 3 PDF reports to the Data Analyst.
+2026-12-06 19:00:20,387 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] Data Analyst is generating PDF reports.
+2026-12-06 19:00:23,405 | matplotlib.font_manager | INFO | generated new fontManager
+2026-12-06 19:00:23,698 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-06 19:00:23,876 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 19:00:23,876 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 11.000000 seconds
+2026-12-06 19:00:35,052 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 19:00:35,052 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-06 19:00:37,244 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:00:37,244 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-06 19:00:37,924 | DataAnalystAgent | INFO | PDF generated for Santiago Hidalgo
+2026-12-06 19:00:38,459 | DataAnalystAgent | INFO | PDF generated for Rémy Labeau Lascary
+2026-12-06 19:00:39,032 | DataAnalystAgent | INFO | PDF generated for Álvaro Rodríguez
+2026-12-06 19:00:39,036 | ScoutMindCompany | INFO | Results saved to C:\Users\egeme\ScoutMind\reports\20261206_190004_30a60d40
+2026-12-06 19:00:39,038 | ScoutMindCompany | INFO | [20261206_190004_30a60d40] ScoutMind operation completed.
+2026-12-06 19:55:59,132 | ScoutMindCompany | INFO | [20261206_195559_2dd97383] ScoutMind operation started.
+2026-12-06 19:55:59,132 | ScoutMindCompany | INFO | [20261206_195559_2dd97383] B2B Sales is processing the request.
+2026-12-06 19:55:59,132 | B2BSalesAgent | INFO | B2B Sales Agent is processing a task.
+2026-12-06 19:55:59,153 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 19:56:02,908 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 19:56:02,931 | B2BSalesAgent | INFO | B2B Sales Agent completed the task.
+2026-12-06 19:56:02,931 | ScoutMindCompany | INFO | [20261206_195559_2dd97383] Business Analyst is extracting criteria.
+2026-12-06 19:56:02,932 | BusinessAnalystAgent | INFO | Business Analyst Agent is processing a task.
+2026-12-06 19:56:02,932 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 19:56:05,334 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 19:56:05,334 | BusinessAnalystAgent | INFO | Business Analyst Agent completed the task.
+2026-12-06 19:56:05,334 | ScoutMindCompany | INFO | [20261206_195559_2dd97383] Data Analyst is searching players.
+2026-12-06 19:56:05,334 | DataAnalystAgent | INFO | Searching the ScoutMind database.
+2026-12-06 19:56:05,528 | DataAnalystAgent | INFO | 123 candidates found.
+2026-12-06 19:56:05,533 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-06 19:56:07,696 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:56:07,696 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-06 19:56:07,696 | ScoutMindCompany | INFO | [20261206_195559_2dd97383] data_scientist is evaluating candidates.
+2026-12-06 19:56:07,744 | DataScientistAgent | INFO | Development data available for 62 of 123 candidates.
+2026-12-06 19:56:07,744 | DataScientistAgent | INFO | Data Scientist Agent is processing a task.
+2026-12-06 19:56:09,602 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:56:09,602 | DataScientistAgent | INFO | Data Scientist Agent completed the task.
+2026-12-06 19:56:09,602 | ScoutMindCompany | INFO | [20261206_195559_2dd97383] cfo is evaluating candidates.
+2026-12-06 19:56:09,602 | CFOAgent | INFO | Financial assessment completed. Client budget: 30000000 EUR.
+2026-12-06 19:56:09,612 | CFOAgent | INFO | CFO Agent is processing a task.
+2026-12-06 19:56:11,337 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:56:11,337 | CFOAgent | INFO | CFO Agent completed the task.
+2026-12-06 19:56:11,337 | ScoutMindCompany | INFO | [20261206_195559_2dd97383] risk_manager is evaluating candidates.
+2026-12-06 19:56:11,337 | RiskManagerAgent | INFO | Risk assessment completed for 123 candidates.
+2026-12-06 19:56:11,337 | RiskManagerAgent | INFO | Risk Manager Agent is processing a task.
+2026-12-06 19:56:11,431 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 19:56:11,431 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 9.000000 seconds
+2026-12-06 19:56:20,613 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 19:56:20,613 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 8.000000 seconds
+2026-12-06 19:56:28,768 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 19:56:28,784 | RiskManagerAgent | ERROR | Agent task failed.
+Traceback (most recent call last):
+  File "C:\Users\egeme\ScoutMind\agents\base_agent.py", line 45, in respond
+    response = self.__client.generate(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\ScoutMind\services\llm_client.py", line 81, in generate
+    response = self.__client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m95y6k27ern8k47936s745vr` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5245, Requested 3006. Please try again in 1.8825s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-12-06 19:58:35,112 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] ScoutMind operation started.
+2026-12-06 19:58:35,113 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] B2B Sales is processing the request.
+2026-12-06 19:58:35,114 | B2BSalesAgent | INFO | B2B Sales Agent is processing a task.
+2026-12-06 19:58:35,114 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 19:58:37,294 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 19:58:37,294 | B2BSalesAgent | INFO | B2B Sales Agent completed the task.
+2026-12-06 19:58:37,294 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] Business Analyst is extracting criteria.
+2026-12-06 19:58:37,294 | BusinessAnalystAgent | INFO | Business Analyst Agent is processing a task.
+2026-12-06 19:58:37,294 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 19:58:38,075 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 19:58:38,075 | BusinessAnalystAgent | INFO | Business Analyst Agent completed the task.
+2026-12-06 19:58:38,091 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] Data Analyst is searching players.
+2026-12-06 19:58:38,091 | DataAnalystAgent | INFO | Searching the ScoutMind database.
+2026-12-06 19:58:38,265 | DataAnalystAgent | INFO | 123 candidates found.
+2026-12-06 19:58:38,265 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-06 19:58:39,982 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:58:39,982 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-06 19:58:39,982 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] data_scientist is evaluating candidates.
+2026-12-06 19:58:40,013 | DataScientistAgent | INFO | Development data available for 62 of 123 candidates.
+2026-12-06 19:58:40,029 | DataScientistAgent | INFO | Data Scientist Agent is processing a task.
+2026-12-06 19:58:41,553 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:58:41,553 | DataScientistAgent | INFO | Data Scientist Agent completed the task.
+2026-12-06 19:58:41,553 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] cfo is evaluating candidates.
+2026-12-06 19:58:41,569 | CFOAgent | INFO | Financial assessment completed. Client budget: 30000000 EUR.
+2026-12-06 19:58:41,569 | CFOAgent | INFO | CFO Agent is processing a task.
+2026-12-06 19:58:43,844 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:58:43,844 | CFOAgent | INFO | CFO Agent completed the task.
+2026-12-06 19:58:43,844 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] risk_manager is evaluating candidates.
+2026-12-06 19:58:43,850 | RiskManagerAgent | INFO | Risk assessment completed for 123 candidates.
+2026-12-06 19:58:43,854 | RiskManagerAgent | INFO | Risk Manager Agent is processing a task.
+2026-12-06 19:58:43,933 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 19:58:43,933 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 21.000000 seconds
+2026-12-06 19:59:07,104 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:59:07,104 | RiskManagerAgent | INFO | Risk Manager Agent completed the task.
+2026-12-06 19:59:07,104 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] CEO is preparing the final report.
+2026-12-06 19:59:07,119 | CEOAgent | INFO | Final ranking completed for 123 candidates.
+2026-12-06 19:59:07,119 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-06 19:59:07,119 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 19:59:10,827 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 19:59:10,827 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-06 19:59:10,827 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] CEO is assigning reporting tasks.
+2026-12-06 19:59:10,827 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-06 19:59:10,827 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 19:59:13,545 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 19:59:13,545 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-06 19:59:13,545 | CEOAgent | INFO | CEO assigned 3 PDF reports to the Data Analyst.
+2026-12-06 19:59:13,545 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] Data Analyst is generating PDF reports.
+2026-12-06 19:59:13,981 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-06 19:59:14,180 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 19:59:14,180 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 12.000000 seconds
+2026-12-06 19:59:26,366 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 19:59:26,366 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-06 19:59:29,615 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 19:59:29,615 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-06 19:59:30,273 | DataAnalystAgent | INFO | PDF generated for Odsonne Édouard
+2026-12-06 19:59:30,889 | DataAnalystAgent | INFO | PDF generated for Álvaro Rodríguez
+2026-12-06 19:59:31,355 | DataAnalystAgent | INFO | PDF generated for Gerard Moreno
+2026-12-06 19:59:31,365 | ScoutMindCompany | INFO | Results saved to C:\Users\egeme\ScoutMind\reports\20261206_195835_e049b67f
+2026-12-06 19:59:31,365 | ScoutMindCompany | INFO | [20261206_195835_e049b67f] ScoutMind operation completed.
+2026-12-06 20:49:53,414 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] ScoutMind operation started.
+2026-12-06 20:49:53,414 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] B2B Sales is processing the request.
+2026-12-06 20:49:53,414 | B2BSalesAgent | INFO | B2B Sales Agent is processing a task.
+2026-12-06 20:49:53,414 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 20:49:55,908 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 20:49:55,909 | B2BSalesAgent | INFO | B2B Sales Agent completed the task.
+2026-12-06 20:49:55,909 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] Business Analyst is extracting criteria.
+2026-12-06 20:49:55,910 | BusinessAnalystAgent | INFO | Business Analyst Agent is processing a task.
+2026-12-06 20:49:55,910 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 20:49:56,777 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 20:49:56,777 | BusinessAnalystAgent | INFO | Business Analyst Agent completed the task.
+2026-12-06 20:49:56,777 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] Data Analyst is searching players.
+2026-12-06 20:49:56,777 | DataAnalystAgent | INFO | Searching the ScoutMind database.
+2026-12-06 20:49:56,983 | DataAnalystAgent | INFO | 47 candidates found.
+2026-12-06 20:49:56,983 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-06 20:49:59,501 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 20:49:59,502 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-06 20:49:59,502 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] data_scientist is evaluating candidates.
+2026-12-06 20:49:59,548 | DataScientistAgent | INFO | Development data available for 22 of 47 candidates.
+2026-12-06 20:49:59,548 | DataScientistAgent | INFO | Data Scientist Agent is processing a task.
+2026-12-06 20:50:02,006 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 20:50:02,022 | DataScientistAgent | INFO | Data Scientist Agent completed the task.
+2026-12-06 20:50:02,022 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] cfo is evaluating candidates.
+2026-12-06 20:50:02,022 | CFOAgent | INFO | Financial assessment completed. Client budget: 20000000 EUR.
+2026-12-06 20:50:02,022 | CFOAgent | INFO | CFO Agent is processing a task.
+2026-12-06 20:50:02,108 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 20:50:02,108 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 11.000000 seconds
+2026-12-06 20:50:14,876 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 20:50:14,876 | CFOAgent | INFO | CFO Agent completed the task.
+2026-12-06 20:50:14,876 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] risk_manager is evaluating candidates.
+2026-12-06 20:50:14,895 | RiskManagerAgent | INFO | Risk assessment completed for 47 candidates.
+2026-12-06 20:50:14,897 | RiskManagerAgent | INFO | Risk Manager Agent is processing a task.
+2026-12-06 20:50:15,003 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 20:50:15,003 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 7.000000 seconds
+2026-12-06 20:50:22,166 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 20:50:22,166 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 14.000000 seconds
+2026-12-06 20:50:37,934 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 20:50:37,934 | RiskManagerAgent | INFO | Risk Manager Agent completed the task.
+2026-12-06 20:50:37,934 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] CEO is preparing the final report.
+2026-12-06 20:50:37,954 | CEOAgent | INFO | Final ranking completed for 47 candidates.
+2026-12-06 20:50:37,956 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-06 20:50:37,956 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 20:50:41,164 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 20:50:41,164 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-06 20:50:41,164 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] CEO is assigning reporting tasks.
+2026-12-06 20:50:41,164 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-06 20:50:41,164 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-06 20:50:41,605 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 20:50:41,607 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-06 20:50:41,607 | CEOAgent | INFO | CEO assigned 3 PDF reports to the Data Analyst.
+2026-12-06 20:50:41,607 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] Data Analyst is generating PDF reports.
+2026-12-06 20:50:41,610 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-06 20:50:41,700 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 20:50:41,700 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 11.000000 seconds
+2026-12-06 20:50:53,862 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 20:50:53,862 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-06 20:50:54,633 | DataAnalystAgent | INFO | PDF generated for Martim Neto
+2026-12-06 20:50:55,364 | DataAnalystAgent | INFO | PDF generated for Azzedine Ounahi
+2026-12-06 20:50:55,972 | DataAnalystAgent | INFO | PDF generated for Nicolò Fagioli
+2026-12-06 20:50:55,972 | ScoutMindCompany | INFO | Results saved to C:\Users\egeme\ScoutMind\reports\20261206_204953_59b33cf6
+2026-12-06 20:50:55,972 | ScoutMindCompany | INFO | [20261206_204953_59b33cf6] ScoutMind operation completed.
+2026-12-08 00:09:35,040 | ScoutMindCompany | INFO | [20261208_000935_9c5643c1] ScoutMind operation started.
+2026-12-08 00:09:35,041 | ScoutMindCompany | INFO | [20261208_000935_9c5643c1] B2B Sales is processing the request.
+2026-12-08 00:09:35,042 | B2BSalesAgent | INFO | B2B Sales Agent is processing a task.
+2026-12-08 00:09:35,056 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-08 00:09:37,372 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-08 00:09:37,384 | B2BSalesAgent | INFO | B2B Sales Agent completed the task.
+2026-12-08 00:09:37,384 | ScoutMindCompany | INFO | [20261208_000935_9c5643c1] Business Analyst is extracting criteria.
+2026-12-08 00:09:37,384 | BusinessAnalystAgent | INFO | Business Analyst Agent is processing a task.
+2026-12-08 00:09:37,385 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-08 00:09:38,804 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-08 00:09:38,806 | BusinessAnalystAgent | INFO | Business Analyst Agent completed the task.
+2026-12-08 00:09:38,806 | ScoutMindCompany | INFO | [20261208_000935_9c5643c1] Data Analyst is searching players.
+2026-12-08 00:09:38,806 | DataAnalystAgent | INFO | Searching the ScoutMind database.
+2026-12-08 00:09:39,039 | DataAnalystAgent | INFO | 232 candidates found.
+2026-12-08 00:09:39,041 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-08 00:09:41,249 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-08 00:09:41,257 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-08 00:09:41,257 | ScoutMindCompany | INFO | [20261208_000935_9c5643c1] data_scientist is evaluating candidates.
+2026-12-08 00:09:41,304 | DataScientistAgent | INFO | Development data available for 141 of 232 candidates.
+2026-12-08 00:09:41,305 | DataScientistAgent | INFO | Data Scientist Agent is processing a task.
+2026-12-08 00:09:43,486 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-08 00:09:43,487 | DataScientistAgent | INFO | Data Scientist Agent completed the task.
+2026-12-08 00:09:43,488 | ScoutMindCompany | INFO | [20261208_000935_9c5643c1] cfo is evaluating candidates.
+2026-12-08 00:09:43,491 | CFOAgent | INFO | Financial assessment completed. Client budget: 25000000 EUR.
+2026-12-08 00:09:43,493 | CFOAgent | INFO | CFO Agent is processing a task.
+2026-12-08 00:09:43,577 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-08 00:09:43,577 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 6.000000 seconds
+2026-12-08 00:09:50,976 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-08 00:09:50,977 | CFOAgent | INFO | CFO Agent completed the task.
+2026-12-08 00:09:50,978 | ScoutMindCompany | INFO | [20261208_000935_9c5643c1] risk_manager is evaluating candidates.
+2026-12-08 00:09:50,982 | RiskManagerAgent | INFO | Risk assessment completed for 232 candidates.
+2026-12-08 00:09:50,984 | RiskManagerAgent | INFO | Risk Manager Agent is processing a task.
+2026-12-08 00:09:51,072 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-08 00:09:51,073 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 18.000000 seconds
+2026-12-08 00:10:11,467 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-08 00:10:11,469 | RiskManagerAgent | INFO | Risk Manager Agent completed the task.
+2026-12-08 00:10:11,469 | ScoutMindCompany | INFO | [20261208_000935_9c5643c1] CEO is preparing the final report.
+2026-12-08 00:10:11,479 | CEOAgent | INFO | Final ranking completed for 232 candidates.
+2026-12-08 00:10:11,480 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-08 00:10:11,480 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-08 00:10:16,874 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-08 00:10:16,875 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-08 00:10:16,876 | ScoutMindCompany | INFO | [20261208_000935_9c5643c1] CEO is assigning reporting tasks.
+2026-12-08 00:10:16,884 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-08 00:10:16,885 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-08 00:11:48,097 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-08 00:11:48,098 | CEOAgent | ERROR | Agent task failed.
+Traceback (most recent call last):
+  File "C:\Users\egeme\ScoutMind\agents\base_agent.py", line 45, in respond
+    response = self.__client.generate(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\ScoutMind\services\llm_client.py", line 47, in generate
+    response = self.__client.models.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\google\genai\models.py", line 6183, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\google\genai\models.py", line 6024, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\google\genai\models.py", line 4552, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\google\genai\_api_client.py", line 2386, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\google\genai\_api_client.py", line 2162, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\google\genai\_api_client.py", line 2139, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\egeme\anaconda3\envs\scoutmind\Lib\site-packages\google\genai\errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-19 14:56:32,172 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] ScoutMind operation started.
+2026-12-19 14:56:32,172 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] B2B Sales is processing the request.
+2026-12-19 14:56:32,172 | B2BSalesAgent | INFO | B2B Sales Agent is processing a task.
+2026-12-19 14:56:32,188 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-19 14:56:34,174 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 14:56:34,188 | B2BSalesAgent | INFO | B2B Sales Agent completed the task.
+2026-12-19 14:56:34,188 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] Business Analyst is extracting criteria.
+2026-12-19 14:56:34,188 | BusinessAnalystAgent | INFO | Business Analyst Agent is processing a task.
+2026-12-19 14:56:34,188 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-19 14:56:34,998 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 14:56:34,998 | BusinessAnalystAgent | INFO | Business Analyst Agent completed the task.
+2026-12-19 14:56:34,998 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] Data Analyst is searching players.
+2026-12-19 14:56:34,998 | DataAnalystAgent | INFO | Searching the ScoutMind database.
+2026-12-19 14:56:35,299 | DataAnalystAgent | INFO | 15 candidates found.
+2026-12-19 14:56:35,299 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-19 14:56:37,904 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:56:37,906 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-19 14:56:37,906 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] data_scientist is evaluating candidates.
+2026-12-19 14:56:37,967 | DataScientistAgent | INFO | Development data available for 2 of 15 candidates.
+2026-12-19 14:56:37,967 | DataScientistAgent | INFO | Data Scientist Agent is processing a task.
+2026-12-19 14:56:39,852 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:56:39,852 | DataScientistAgent | INFO | Data Scientist Agent completed the task.
+2026-12-19 14:56:39,852 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] cfo is evaluating candidates.
+2026-12-19 14:56:39,852 | CFOAgent | INFO | Financial assessment completed. Client budget: 10000000 EUR.
+2026-12-19 14:56:39,852 | CFOAgent | INFO | CFO Agent is processing a task.
+2026-12-19 14:56:41,482 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:56:41,482 | CFOAgent | INFO | CFO Agent completed the task.
+2026-12-19 14:56:41,482 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] risk_manager is evaluating candidates.
+2026-12-19 14:56:41,482 | RiskManagerAgent | INFO | Risk assessment completed for 15 candidates.
+2026-12-19 14:56:41,482 | RiskManagerAgent | INFO | Risk Manager Agent is processing a task.
+2026-12-19 14:56:41,595 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-19 14:56:41,595 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 13.000000 seconds
+2026-12-19 14:56:56,533 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:56:56,533 | RiskManagerAgent | INFO | Risk Manager Agent completed the task.
+2026-12-19 14:56:56,533 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] CEO is preparing the final report.
+2026-12-19 14:56:56,540 | CEOAgent | INFO | Final ranking completed for 15 candidates.
+2026-12-19 14:56:56,540 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-19 14:56:56,540 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-19 14:57:00,032 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 14:57:00,032 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-19 14:57:00,032 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] CEO is assigning reporting tasks.
+2026-12-19 14:57:00,032 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-19 14:57:00,032 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-19 14:57:00,652 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 14:57:00,652 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-19 14:57:00,652 | CEOAgent | INFO | CEO assigned 3 PDF reports to the Data Analyst.
+2026-12-19 14:57:00,652 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] Data Analyst is generating PDF reports.
+2026-12-19 14:57:01,279 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-19 14:57:01,369 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-19 14:57:01,369 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 5.000000 seconds
+2026-12-19 14:57:06,444 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-19 14:57:06,444 | groq._base_client | INFO | Retrying request to /openai/v1/chat/completions in 12.000000 seconds
+2026-12-19 14:57:20,103 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:57:20,103 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-19 14:57:20,797 | DataAnalystAgent | INFO | PDF generated for Santiago Hidalgo
+2026-12-19 14:57:21,459 | DataAnalystAgent | INFO | PDF generated for Rémy Labeau Lascary
+2026-12-19 14:57:22,081 | DataAnalystAgent | INFO | PDF generated for Álvaro Rodríguez
+2026-12-19 14:57:22,091 | ScoutMindCompany | INFO | Results saved to C:\Users\egeme\ScoutMind\reports\20261219_145632_c46f25e4
+2026-12-19 14:57:22,091 | ScoutMindCompany | INFO | [20261219_145632_c46f25e4] ScoutMind operation completed.
+2026-12-19 15:27:08,496 | ScoutMindCompany | INFO | [20261219_152708_38c97924] ScoutMind operation started.
+2026-12-19 15:27:08,497 | ScoutMindCompany | INFO | [20261219_152708_38c97924] B2B Sales is processing the request.
+2026-12-19 15:27:08,497 | B2BSalesAgent | INFO | B2B Sales Agent is processing a task.
+2026-12-19 15:27:08,509 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-19 15:27:10,466 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 15:27:10,477 | B2BSalesAgent | INFO | B2B Sales Agent completed the task.
+2026-12-19 15:27:10,477 | ScoutMindCompany | INFO | [20261219_152708_38c97924] Business Analyst is extracting criteria.
+2026-12-19 15:27:10,478 | BusinessAnalystAgent | INFO | Business Analyst Agent is processing a task.
+2026-12-19 15:27:10,478 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-19 15:27:11,907 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 15:27:11,909 | BusinessAnalystAgent | INFO | Business Analyst Agent completed the task.
+2026-12-19 15:27:11,909 | ScoutMindCompany | INFO | [20261219_152708_38c97924] Data Analyst is searching players.
+2026-12-19 15:27:11,909 | DataAnalystAgent | INFO | Searching the ScoutMind database.
+2026-12-19 15:27:12,102 | DataAnalystAgent | INFO | 15 candidates found.
+2026-12-19 15:27:12,103 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-19 15:27:14,796 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 15:27:14,803 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-19 15:27:14,803 | ScoutMindCompany | INFO | [20261219_152708_38c97924] data_scientist is evaluating candidates.
+2026-12-19 15:27:14,840 | DataScientistAgent | INFO | Development data available for 2 of 15 candidates.
+2026-12-19 15:27:14,841 | DataScientistAgent | INFO | Data Scientist Agent is processing a task.
+2026-12-19 15:27:34,590 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 15:27:34,591 | DataScientistAgent | INFO | Data Scientist Agent completed the task.
+2026-12-19 15:27:34,592 | ScoutMindCompany | INFO | [20261219_152708_38c97924] cfo is evaluating candidates.
+2026-12-19 15:27:34,594 | CFOAgent | INFO | Financial assessment completed. Client budget: 10000000 EUR.
+2026-12-19 15:27:34,595 | CFOAgent | INFO | CFO Agent is processing a task.
+2026-12-19 15:27:54,019 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 15:27:54,021 | CFOAgent | INFO | CFO Agent completed the task.
+2026-12-19 15:27:54,021 | ScoutMindCompany | INFO | [20261219_152708_38c97924] risk_manager is evaluating candidates.
+2026-12-19 15:27:54,025 | RiskManagerAgent | INFO | Risk assessment completed for 15 candidates.
+2026-12-19 15:27:54,027 | RiskManagerAgent | INFO | Risk Manager Agent is processing a task.
+2026-12-19 15:28:14,420 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 15:28:14,421 | RiskManagerAgent | INFO | Risk Manager Agent completed the task.
+2026-12-19 15:28:14,421 | ScoutMindCompany | INFO | [20261219_152708_38c97924] CEO is preparing the final report.
+2026-12-19 15:28:14,427 | CEOAgent | INFO | Final ranking completed for 15 candidates.
+2026-12-19 15:28:14,428 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-19 15:28:14,428 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-19 15:28:17,796 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 15:28:17,797 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-19 15:28:17,798 | ScoutMindCompany | INFO | [20261219_152708_38c97924] CEO is assigning reporting tasks.
+2026-12-19 15:28:17,798 | CEOAgent | INFO | CEO Agent is processing a task.
+2026-12-19 15:28:17,798 | google_genai.models | INFO | AFC is enabled with max remote calls: 10.
+2026-12-19 15:28:19,281 | httpx2 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 15:28:19,282 | CEOAgent | INFO | CEO Agent completed the task.
+2026-12-19 15:28:19,283 | CEOAgent | INFO | CEO assigned 3 PDF reports to the Data Analyst.
+2026-12-19 15:28:19,283 | ScoutMindCompany | INFO | [20261219_152708_38c97924] Data Analyst is generating PDF reports.
+2026-12-19 15:28:19,818 | DataAnalystAgent | INFO | Data Analyst Agent is processing a task.
+2026-12-19 15:28:33,316 | httpx | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 15:28:33,318 | DataAnalystAgent | INFO | Data Analyst Agent completed the task.
+2026-12-19 15:28:33,788 | DataAnalystAgent | INFO | PDF generated for Santiago Hidalgo
+2026-12-19 15:28:34,344 | DataAnalystAgent | INFO | PDF generated for Rémy Labeau Lascary
+2026-12-19 15:28:34,757 | DataAnalystAgent | INFO | PDF generated for Álvaro Rodríguez
+2026-12-19 15:28:34,764 | ScoutMindCompany | INFO | Results saved to C:\Users\egeme\ScoutMind\reports\20261219_152708_38c97924
+2026-12-19 15:28:34,764 | ScoutMindCompany | INFO | [20261219_152708_38c97924] ScoutMind operation completed.

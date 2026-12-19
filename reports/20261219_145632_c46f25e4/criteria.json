@@ -1,0 +1,10 @@
+{
+    "position": "FW",
+    "sub_position": "Centre-Forward",
+    "max_age": 23,
+    "budget": 10000000,
+    "min_minutes": 900,
+    "season": "2025/26",
+    "tactical_style": "high_press",
+    "limit": 10
+}
