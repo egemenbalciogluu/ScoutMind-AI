@@ -164,7 +164,7 @@ of the developed system.
 - Python: 3.11.18
 - Operating System: Windows
 
-## API Rate Limit Management
+## 13. API Rate Limit Management
 
 A 20-second delay is implemented between designated
 API operations to reduce the likelihood of rate limit
