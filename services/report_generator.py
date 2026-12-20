@@ -593,7 +593,9 @@ class ReportGenerator:
 
         text(
             28, 30,
-            "Sources: FBref, Understat, SofaScore, Transfermarkt",
+            ("Source: Synthetic test data (fictional players)"
+             if player.get("league") == "Synthetic Test League"
+             else "Sources: FBref, Understat, SofaScore, Transfermarkt"),
             8, self.MUTED
         )
 
@@ -607,3 +609,6 @@ class ReportGenerator:
         pdf.save()
 
         return output_path
+
+
+

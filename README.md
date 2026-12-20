@@ -48,7 +48,7 @@ API keys can be obtained from:
 Never share your API keys or include the apikeys.env
 file in a public repository or submission archive.
 
-The SQLite database must be available at:
+The included synthetic test database is available at:
 
     data/scoutmind.db
 
@@ -99,7 +99,7 @@ through a single entry point.
 - agents/: Specialized AI agent classes
 - prompts/: Individual system prompts
 - services/: Database, analytical and reporting services
-- data/: SQLite player database
+- data/: Synthetic SQLite test database
 - reports/: Automatically generated recruitment reports
 - logs/: System execution logs
 - company.py: Agent orchestration
@@ -111,7 +111,7 @@ through a single entry point.
 
 ## 8. Data Sources
 
-The system uses historical player performance data
+The original research run used historical player performance data
 from FBref, Understat, and SofaScore, together with
 estimated market values from Transfermarkt.
 
@@ -123,7 +123,7 @@ Financial and player profile dataset:
 
 https://github.com/dcaribou/transfermarkt-datasets
 
-The database covers the 2024/25 and 2025/26 seasons.
+The original research data covered the 2024/25 and 2025/26 seasons. The historical database is not included; see Section 14.
 
 ## 9. System Outputs
 
@@ -173,9 +173,17 @@ on API availability and model response times.
 
 ## 14. Database Availability
 
-The SQLite database is not distributed through this
-repository due to data redistribution considerations.
-Live execution requires a database at data/scoutmind.db.
+The historical database is not redistributed due to data-source usage conditions.
+The included data/scoutmind.db is an independently generated synthetic test
+database: 60 fictional players, 120 player-season records, and 240 fictional
+market-value observations. It supports FW, MF, DF, and GK for 2024/25 and
+2025/26. All player names begin with TEST, and the league is named
+Synthetic Test League. No real player records or photos are included in this
+database. It is intended solely to test the application workflow.
 
-Previously generated example reports are provided
-in the reports/ directory for inspection.
+The scenario in Section 5 can be run using this database with valid API keys.
+New rankings and reports describe fictional players and will differ from the
+historical example. The existing files in reports/20261219_145632_c46f25e4/
+are archived outputs from the earlier historical research run; they are not
+outputs of the synthetic database. The synthetic database does not establish
+real-world scouting accuracy.
