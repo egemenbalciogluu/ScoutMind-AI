@@ -6,5 +6,3 @@ __pycache__/
 *.pyc
 *.bak
 data/raw/
-
-data/scoutmind.db
